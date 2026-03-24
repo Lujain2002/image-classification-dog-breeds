@@ -1,4 +1,4 @@
-# 🐶 Image Classification for a City Dog Show
+# 🐶 Udacity image classification project
 
 ## 📌 Project Overview
 This project uses pre-trained Convolutional Neural Networks (CNNs) to classify images as **dogs or not dogs**, and to identify the **breed of dogs**.
